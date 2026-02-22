@@ -1,0 +1,4 @@
+bin/
+db_data/*.db
+.settings/
+*.class
